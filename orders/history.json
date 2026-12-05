@@ -7612,9 +7612,9 @@
   {
    "abandoned": 0,
    "carts": 97,
-   "checkout_visits": 66,
+   "checkout_visits": 67,
    "date": "2026-12-04",
-   "engaged_sessions": 7460,
+   "engaged_sessions": 7535,
    "glp1_first": 2,
    "glp1_renewal": 0,
    "orders": 18,
@@ -7645,7 +7645,7 @@
     0
    ],
    "org_checkout_visits": 38,
-   "organic_visits": 4357,
+   "organic_visits": 4402,
    "partial": true,
    "qa_orders": 0,
    "reached_checkout": 9,
