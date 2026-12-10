@@ -8018,6 +8018,16 @@
     0
    ],
    "revenue_cents": 217365
+  },
+  {
+   "carts": 4,
+   "checkout_visits": 2,
+   "date": "2026-12-10",
+   "engaged_sessions": 203,
+   "org_checkout_visits": 2,
+   "organic_visits": 133,
+   "partial": false,
+   "reached_checkout": 0
   }
  ]
 }
