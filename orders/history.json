@@ -8296,7 +8296,7 @@
    "carts": 126,
    "checkout_visits": 83,
    "date": "2026-12-14",
-   "engaged_sessions": 3537,
+   "engaged_sessions": 3579,
    "glp1_first": 1,
    "glp1_renewal": 0,
    "orders": 19,
@@ -8327,7 +8327,7 @@
     0
    ],
    "org_checkout_visits": 52,
-   "organic_visits": 2149,
+   "organic_visits": 2179,
    "partial": true,
    "qa_orders": 2,
    "reached_checkout": 10,
