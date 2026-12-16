@@ -8432,7 +8432,7 @@
    "carts": 26,
    "checkout_visits": 14,
    "date": "2026-12-16",
-   "engaged_sessions": 483,
+   "engaged_sessions": 507,
    "glp1_first": 0,
    "glp1_renewal": 0,
    "orders": 1,
@@ -8463,7 +8463,7 @@
     0
    ],
    "org_checkout_visits": 7,
-   "organic_visits": 285,
+   "organic_visits": 301,
    "partial": true,
    "qa_orders": 1,
    "reached_checkout": 0,
