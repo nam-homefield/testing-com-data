@@ -8566,13 +8566,13 @@
   },
   {
    "abandoned": 0,
-   "carts": 62,
-   "checkout_visits": 49,
+   "carts": 63,
+   "checkout_visits": 50,
    "date": "2026-12-18",
-   "engaged_sessions": 2236,
+   "engaged_sessions": 2272,
    "glp1_first": 2,
    "glp1_renewal": 0,
-   "orders": 14,
+   "orders": 15,
    "orders_by_hour": [
     1,
     0,
@@ -8589,7 +8589,7 @@
     0,
     2,
     0,
-    0,
+    1,
     0,
     0,
     0,
@@ -8599,8 +8599,8 @@
     0,
     0
    ],
-   "org_checkout_visits": 29,
-   "organic_visits": 1238,
+   "org_checkout_visits": 30,
+   "organic_visits": 1257,
    "partial": true,
    "qa_orders": 0,
    "reached_checkout": 5,
@@ -8620,7 +8620,7 @@
     0,
     29000,
     0,
-    0,
+    12500,
     0,
     0,
     0,
@@ -8630,7 +8630,7 @@
     0,
     0
    ],
-   "revenue_cents": 305330
+   "revenue_cents": 317830
   }
  ]
 }
