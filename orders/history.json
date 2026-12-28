@@ -9184,7 +9184,7 @@
    "engaged_sessions": 2317,
    "glp1_first": 1,
    "glp1_renewal": 0,
-   "orders": 10,
+   "orders": 11,
    "orders_by_hour": [
     0,
     0,
@@ -9208,7 +9208,7 @@
     1,
     3,
     0,
-    0,
+    1,
     0
    ],
    "org_checkout_visits": 30,
@@ -9239,10 +9239,10 @@
     26500,
     161500,
     0,
-    0,
+    14500,
     0
    ],
-   "revenue_cents": 265400
+   "revenue_cents": 279900
   }
  ]
 }
