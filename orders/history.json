@@ -9314,7 +9314,7 @@
   },
   {
    "abandoned": 0,
-   "carts": 112,
+   "carts": 113,
    "checkout_visits": 77,
    "date": "2026-12-29",
    "engaged_sessions": 3496,
@@ -9351,7 +9351,7 @@
    "organic_visits": 2238,
    "partial": true,
    "qa_orders": 0,
-   "reached_checkout": 8,
+   "reached_checkout": 9,
    "revenue_by_hour_cents": [
     0,
     0,
